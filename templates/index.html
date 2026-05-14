@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>NetSecurity</title>
+
+    <style>
+
+        body{
+
+            background-color: #050505;
+
+            color: lime;
+
+            font-family: Consolas, monospace;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            min-height: 100vh;
+
+            padding: 40px 0;
+
+            margin: 0;
+        }
+
+        .container{
+
+            background-color: rgba(0,0,0,0.85);
+
+            border: 2px solid lime;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            width: 550px;
+
+            text-align: center;
+
+            box-shadow: 0 0 30px lime;
+        }
+
+        h1{
+
+            font-size: 42px;
+
+            margin-bottom: 30px;
+
+            text-shadow: 0 0 15px lime;
+        }
+
+        input{
+
+            padding: 12px;
+
+            width: 90%;
+
+            font-size: 18px;
+
+            border: 2px solid lime;
+
+            border-radius: 10px;
+
+            background-color: black;
+
+            color: lime;
+
+            outline: none;
+        }
+
+        input:focus{
+
+            box-shadow: 0 0 15px lime;
+        }
+
+        select{
+
+            padding: 12px;
+
+            font-size: 18px;
+
+            background-color: black;
+
+            color: lime;
+
+            border: 2px solid lime;
+
+            border-radius: 10px;
+
+            outline: none;
+
+            margin-top: 20px;
+        }
+
+        select:focus{
+
+            box-shadow: 0 0 15px lime;
+        }
+
+        button{
+
+            padding: 12px 25px;
+
+            font-size: 18px;
+
+            background-color: lime;
+
+            color: black;
+
+            border: none;
+
+            border-radius: 10px;
+
+            cursor: pointer;
+
+            margin-top: 25px;
+
+            margin-right: 10px;
+
+            transition: 0.3s;
+        }
+
+        button:hover{
+
+            background-color: cyan;
+
+            box-shadow: 0 0 20px cyan;
+        }
+
+        .result{
+
+            margin-top: 35px;
+
+            color: cyan;
+
+            word-wrap: break-word;
+        }
+
+        .result h2{
+
+            font-size: 30px;
+
+            margin-bottom: 15px;
+        }
+
+        .result h3{
+
+            margin-top: 20px;
+
+            color: lime;
+        }
+
+        .result p{
+
+            font-size: 22px;
+        }
+
+        .logs-box{
+
+            max-height: 200px;
+
+            overflow-y: auto;
+
+            border: 1px solid lime;
+
+            padding: 10px;
+
+            margin-top: 20px;
+
+            text-align: left;
+        }
+
+        .alert{
+
+            color: red;
+
+            font-weight: bold;
+
+            animation: blink 1s infinite;
+
+            text-shadow: 0 0 15px red;
+        }
+
+        @keyframes blink{
+
+            0%{
+
+                opacity: 1;
+            }
+
+            50%{
+
+                opacity: 0;
+            }
+
+            100%{
+
+                opacity: 1;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Secure Communication System</h1>
+
+        <form method="POST">
+
+            <input type="text"
+                   name="message"
+                   placeholder="Enter Secret Message"
+                   required>
+
+            <br><br>
+
+            <select name="shift">
+
+                <option value="1">Shift 1</option>
+
+                <option value="3">Shift 3</option>
+
+                <option value="5">Shift 5</option>
+
+                <option value="7">Shift 7</option>
+
+            </select>
+
+            <br><br>
+
+            <button type="submit" name="action" value="encrypt">
+
+                Encrypt
+
+            </button>
+
+            <button type="submit" name="action" value="decrypt">
+
+                Decrypt
+
+            </button>
+
+        </form>
+
+        <div class="result">
+
+            <h2>Encrypted Message:</h2>
+
+            <p>{{ encrypted_text }}</p>
+
+            <h2>Decrypted Message:</h2>
+
+            <p>{{ decrypted_text }}</p>
+
+            <h3>Hash Value:</h3>
+
+            <p>{{ hash_value }}</p>
+
+            <h3>Timestamp:</h3>
+
+            <p>{{ timestamp }}</p>
+
+            <h3>Packet Status:</h3>
+
+            <p>{{ packet_status }}</p>
+
+            <h3>Alert Status:</h3>
+
+            <p class="alert">{{ alert_message }}</p>
+
+            <h3>Security Logs:</h3>
+
+            <div class="logs-box">
+
+                {% for log in logs_data %}
+
+                    <p>{{ log }}</p>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
