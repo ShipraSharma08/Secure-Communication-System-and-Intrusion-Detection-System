@@ -634,3 +634,105 @@ TIME: 2026-05-14 22:04:49.877994
 -------------------------
 
 
+
+
+MESSAGE:  simmi
+
+ENCRYPTED:  tjnnj
+
+DECRYPTED: 
+
+STATUS: SECURE
+
+ALERT: SYSTEM SECURE
+
+TIME: 2026-05-14 23:20:27.149432
+
+-------------------------
+
+
+
+
+MESSAGE: simmi
+
+ENCRYPTED: tjnnj
+
+DECRYPTED: 
+
+STATUS: SECURE
+
+ALERT: SYSTEM SECURE
+
+TIME: 2026-05-14 23:20:32.467843
+
+-------------------------
+
+
+
+
+MESSAGE: virus
+
+ENCRYPTED: wjsvt
+
+DECRYPTED: 
+
+STATUS: SECURE
+
+ALERT: THREAT DETECTED
+
+TIME: 2026-05-14 23:20:40.335895
+
+-------------------------
+
+
+
+
+MESSAGE: simmi
+
+ENCRYPTED: tjnnj
+
+DECRYPTED: 
+
+STATUS: SECURE
+
+ALERT: SYSTEM SECURE
+
+TIME: 2026-05-15 15:29:20.499621
+
+-------------------------
+
+
+
+
+MESSAGE: hello
+
+ENCRYPTED: ifmmp
+
+DECRYPTED: 
+
+STATUS: SECURE
+
+ALERT: SYSTEM SECURE
+
+TIME: 2026-05-15 15:30:44.336902
+
+-------------------------
+
+
+
+
+MESSAGE: malware
+
+ENCRYPTED: nbmxbsf
+
+DECRYPTED: 
+
+STATUS: SECURE
+
+ALERT: THREAT DETECTED
+
+TIME: 2026-05-15 15:30:52.458129
+
+-------------------------
+
+
